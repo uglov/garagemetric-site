@@ -28,7 +28,7 @@
   <div class="shell prose">
     <p class="kicker">GARAGEMETRIC</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: December 1, 2026 · Applies to GarageMetric 1.0 and this website.</p>
+    <p class="meta">Effective date: December 2, 2026 · Applies to GarageMetric 1.0 and this website.</p>
     <p class="lead">
       GarageMetric is a vehicle maintenance and service-history application.
       This policy explains what information the app processes, why it is used,
@@ -47,6 +47,19 @@
         session management and security. Your password is submitted to the
         authentication service over HTTPS and is not stored in GarageMetric's
         garage records.
+      </p>
+
+      <h3>Network and diagnostic information</h3>
+      <p>
+        When the app connects to cloud services, Supabase and its infrastructure
+        providers may record your IP address, client and app version information,
+        account and session identifiers, request URLs and methods, timestamps,
+        response status, request sizes, response times and network security
+        metadata, including network fingerprints and client trust indicators.
+        Their infrastructure may infer an approximate location (country, region
+        and city) from your IP address. These records can be linked to your
+        account when you are signed in. GarageMetric does not request device
+        location permissions or access GPS for this purpose.
       </p>
 
       <h3>Garage and maintenance information</h3>
@@ -83,6 +96,7 @@
         <li>To create and restore private cloud backups when you request them.</li>
         <li>To store and synchronize service attachments you choose to upload.</li>
         <li>To detect and resolve synchronization conflicts without silently overwriting changes.</li>
+        <li>To operate and protect cloud services, prevent abuse, and diagnose service and network problems.</li>
       </ul>
     </section>
 
@@ -99,6 +113,9 @@
         its subprocessors. Network traffic is sent over encrypted HTTPS
         connections. Cloud records are account-scoped and service attachments
         are stored in private storage rather than a public file bucket.
+        The primary Supabase project region is West EU (Ireland). This does not
+        mean that all processing by Supabase and its subprocessors is confined
+        to that region.
       </p>
     </section>
 
@@ -147,7 +164,11 @@
         The current device's account workspace is also cleared. Infrastructure
         providers may retain limited backup or security records temporarily
         where required for service reliability, abuse prevention or legal
-        compliance.
+        compliance. Infrastructure request logs may remain for the provider's
+        applicable retention period even after account deletion. Standard
+        dashboard log availability currently depends on the service plan (one day
+        on our current Free plan); this is not a guarantee of deletion from every
+        provider system or backup at that time.
       </p>
       <p>
         See the <a href="../delete-account/">Account Deletion page</a> for the
