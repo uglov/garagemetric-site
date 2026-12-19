@@ -28,7 +28,7 @@
   <div class="shell prose">
     <p class="kicker">GARAGEMETRIC</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: December 2, 2026 · Applies to GarageMetric 1.0 and this website.</p>
+    <p class="meta">Updated December 19, 2026 · Covers GarageMetric 1.0, 1.1 and this website.</p>
     <p class="lead">
       GarageMetric is a vehicle maintenance and service-history application.
       This policy explains what information the app processes, why it is used,
@@ -122,12 +122,7 @@
     <section>
       <h2>4. Quick Add and AI</h2>
       <p>
-        In GarageMetric 1.0, Quick Add uses the local parser when the production
-        remote-AI endpoint is not enabled. Version 1.0 does not expose remote
-        voice-AI processing in the production app and does not request
-        microphone recording permission. If a future GarageMetric release
-        enables remote AI processing, this policy will be updated before that
-        processing is introduced.
+        In versions 1.0 and 1.1, GarageMetric processes Quick Add text on your device. The app does not send it to a remote AI service or request microphone recording permission. We will update this policy before introducing remote AI processing.
       </p>
     </section>
 
@@ -135,15 +130,14 @@
       <h2>5. Notifications</h2>
       <p>
         GarageMetric can schedule maintenance and custom reminders on your
-        device. Notification permission is used for those reminders. GarageMetric
-        1.0 does not use notification permission for advertising.
+        device. Notification permission is used for those reminders. GarageMetric does not use notification permission for advertising.
       </p>
     </section>
 
     <section>
       <h2>6. Advertising, sale of data and tracking</h2>
       <p>
-        GarageMetric 1.0 does not contain advertising SDKs, does not sell your
+        GarageMetric does not contain advertising SDKs, does not sell your
         personal information, and does not use your garage data for cross-app
         advertising or behavioral advertising.
       </p>
@@ -157,11 +151,15 @@
         the app. Cloud information remains associated with your account until
         it is deleted through GarageMetric features or the account is deleted.
       </p>
+      <h3>Individual records and attachments</h3>
+      <p>Once Cloud Sync accepts a deletion, GarageMetric clears the record’s content and keeps a deletion marker so other devices can apply the change. This marker can include account, record and device IDs, version and revision numbers, timestamps and an attachment storage path. Removing the file itself may require another successful sync.</p>
+      <h3>Cloud backups</h3>
+      <p>An earlier backup may contain deleted records and attachments until you replace or delete it. You can <a href="../delete-data/">delete your cloud backup while keeping your account</a>. Your local garage and Cloud Sync data stay unchanged. If backup file cleanup is still pending, retry it in the app once you reconnect.</p>
+      <h3>Account deletion</h3>
+      <p>When you <a href="../delete-account/">delete your account</a>, GarageMetric removes the cloud account, synced data, cloud backup and private cloud attachments. Deleting through the app also clears the account workspace on that device. Web deletion does not clear devices. Other devices may keep local copies until you clear the app’s data or uninstall it.</p>
+      <h3>Provider logs and backups</h3>
       <p>
-        When account deletion succeeds, GarageMetric deletes the cloud
-        authentication account, synchronized GarageMetric records, cloud
-        backups and private cloud attachments associated with that account.
-        The current device's account workspace is also cleared. Infrastructure
+        Infrastructure
         providers may retain limited backup or security records temporarily
         where required for service reliability, abuse prevention or legal
         compliance. Infrastructure request logs may remain for the provider's
@@ -169,10 +167,6 @@
         dashboard log availability currently depends on the service plan (one day
         on our current Free plan); this is not a guarantee of deletion from every
         provider system or backup at that time.
-      </p>
-      <p>
-        See the <a href="../delete-account/">Account Deletion page</a> for the
-        in-app and web deletion options.
       </p>
     </section>
 
